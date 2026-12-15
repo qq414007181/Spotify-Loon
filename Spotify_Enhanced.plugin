@@ -1,11 +1,7 @@
 #!name = Spotify Enhanced (Loon)
-#!desc = Spotify 隐私与稳定性增强：拦截独立分析请求，避免改写播放列表/播放控制 API。不会解锁 Premium 或保证移除音频广告。
+#!desc = Spotify 图标与兼容性配置；不拦截 Spotify 请求，避免影响歌单、播放控制和播放模式。
 #!author = ChatGPT
 #!homepage = https://github.com/qq414007181/Spotify-Loon
 #!icon = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Spotify.png
 #!system = iOS,iPadOS,macOS
 #!type = normal
-
-[Rule]
-# 仅拦截独立分析域名；不拦截 Spotify 核心 API、歌单、播放控制及音频 CDN。
-DOMAIN,analytics.spotify.com,REJECT
