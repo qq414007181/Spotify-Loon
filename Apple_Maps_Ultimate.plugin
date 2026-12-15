@@ -1,0 +1,16 @@
+#!name = Apple Maps Ultimate
+#!desc = Apple 地图网络优化：地图数据、卫星影像、3D/Flyover、Look Around 相关域名分流；不修改地图功能或地区权限
+#!author = ChatGPT
+#!homepage = https://developer.apple.com/documentation/mapkit
+#!loon_version = 3.2.0
+
+[Rule]
+# Apple Maps 主入口与地图内容
+DOMAIN-SUFFIX,maps.apple.com,PROXY
+
+# Apple 地图搜索、地点与地图配置服务
+DOMAIN,api.smoot.apple.com,PROXY
+DOMAIN,configuration.ls.apple.com,PROXY
+
+# Apple 地图相关数据服务
+DOMAIN-SUFFIX,ls.apple.com,PROXY
