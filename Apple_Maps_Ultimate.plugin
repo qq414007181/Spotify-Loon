@@ -1,5 +1,5 @@
 #!name = Apple Maps Ultimate
-#!desc = Apple 地图网络分流辅助：地图入口、搜索、配置与地图服务域名走插件映射的代理策略；不含 MITM/Rewrite，不解锁苹果地区限制
+#!desc = Apple 地图网络分流辅助：地图入口、搜索、配置与地图服务域名走「手动选择」策略组；不含 MITM/Rewrite，不解锁苹果地区限制
 #!author = ChatGPT
 #!homepage = https://iringo.nanocat.cloud/guide/GeoServices/map-kit
 #!loon_version = 3.5.1
@@ -8,15 +8,15 @@
 
 [Rule]
 # Apple 地图主入口
-DOMAIN-SUFFIX,maps.apple.com,PROXY
+DOMAIN-SUFFIX,maps.apple.com,手动选择
 
 # Apple 地图搜索与地点服务
-DOMAIN,api.smoot.apple.com,PROXY
+DOMAIN,api.smoot.apple.com,手动选择
 
 # Apple 地图配置与地区检测服务（仅分流，不解密或改写）
-DOMAIN,configuration.ls.apple.com,PROXY
-DOMAIN,gspe1-ssl.ls.apple.com,PROXY
-DOMAIN,gspe35-ssl.ls.apple.com,PROXY
+DOMAIN,configuration.ls.apple.com,手动选择
+DOMAIN,gspe1-ssl.ls.apple.com,手动选择
+DOMAIN,gspe35-ssl.ls.apple.com,手动选择
 
 # Apple 地图相关数据服务
-DOMAIN-SUFFIX,ls.apple.com,PROXY
+DOMAIN-SUFFIX,ls.apple.com,手动选择
