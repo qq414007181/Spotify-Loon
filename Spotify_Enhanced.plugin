@@ -2,6 +2,7 @@
 #!desc = Spotify 隐私与稳定性增强：拦截独立分析请求，避免改写播放列表/播放控制 API。不会解锁 Premium 或保证移除音频广告。
 #!author = ChatGPT
 #!homepage = https://github.com/qq414007181/Spotify-Loon
+#!icon = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Spotify.png
 #!system = iOS,iPadOS,macOS
 #!type = normal
 
